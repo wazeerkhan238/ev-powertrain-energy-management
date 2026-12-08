@@ -1,0 +1,29 @@
+{
+  "normal": {
+    "controller": "Normal Driving",
+    "distance_km": 9.608379098726889,
+    "consumed_energy_wh": 1269.5843402372518,
+    "regenerated_energy_wh": 24.371213699075142,
+    "net_energy_wh": 1245.2131265381768,
+    "specific_energy_wh_km": 129.596585828214,
+    "final_soc_percent": 78.06824464097002,
+    "speed_tracking_rmse_kmh": 1.1784490909606111,
+    "peak_battery_power_kw": 17.779673257700768,
+    "peak_regen_power_kw": 6.876390185881987
+  },
+  "eco": {
+    "controller": "Rule-Based Eco Driving",
+    "distance_km": 9.609100094168669,
+    "consumed_energy_wh": 1260.0320699579422,
+    "regenerated_energy_wh": 72.38107314047001,
+    "net_energy_wh": 1187.650996817472,
+    "specific_energy_wh_km": 123.59648512124502,
+    "final_soc_percent": 78.15693756066496,
+    "speed_tracking_rmse_kmh": 1.326373452382817,
+    "peak_battery_power_kw": 17.786029118979883,
+    "peak_regen_power_kw": 13.850472990649042
+  },
+  "eco_energy_saving_percent": 4.622672897830223,
+  "ekf_soc_rmse_percentage_points": 0.3262214002933747,
+  "distance_difference_percent": 0.007503819680423308
+}

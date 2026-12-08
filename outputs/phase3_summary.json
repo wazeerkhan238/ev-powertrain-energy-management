@@ -1,0 +1,145 @@
+{
+  "status": "validated",
+  "phase1_regression_preserved": true,
+  "phase2_regression_preserved": true,
+  "mpc_configuration": {
+    "prediction_horizon_steps": 10,
+    "sampling_interval_s": 1.0,
+    "solver": "SciPy SLSQP",
+    "maximum_acceleration_m_s2": 1.55,
+    "maximum_deceleration_m_s2": 2.7,
+    "regenerative_braking_fraction": 0.9,
+    "objective_weights": {
+      "speed_tracking": 12.0,
+      "acceleration": 0.18,
+      "acceleration_change": 2.0,
+      "traction_energy_proxy": 1.0
+    }
+  },
+  "controller_results": [
+    {
+      "controller": "Normal Driving",
+      "distance_km": 12.00057804614887,
+      "consumed_energy_wh": 2055.3115911007653,
+      "regenerated_energy_wh": 200.97025272602008,
+      "net_energy_wh": 1854.3413383747452,
+      "specific_energy_wh_km": 154.52100150874196,
+      "final_soc_percent": 77.11498162629088,
+      "speed_tracking_rmse_kmh": 3.343949323133168,
+      "peak_battery_power_kw": 43.39120268848485,
+      "peak_regen_power_kw": 9.39234559959682,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 0.0,
+      "saving_vs_eco_percent": -15.283408580420339
+    },
+    {
+      "controller": "Rule-Based Eco Driving",
+      "distance_km": 12.001816647214397,
+      "consumed_energy_wh": 2047.3900118058828,
+      "regenerated_energy_wh": 438.883322761224,
+      "net_energy_wh": 1608.5066890446587,
+      "specific_energy_wh_km": 134.02193487250037,
+      "final_soc_percent": 77.49359692510163,
+      "speed_tracking_rmse_kmh": 3.748031796492963,
+      "peak_battery_power_kw": 43.05113142012282,
+      "peak_regen_power_kw": 18.39559921534861,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 13.25724904270055,
+      "saving_vs_eco_percent": 0.0
+    },
+    {
+      "controller": "Normal Driving",
+      "distance_km": 23.282541142630617,
+      "consumed_energy_wh": 4310.625460045347,
+      "regenerated_energy_wh": 291.5629828828387,
+      "net_energy_wh": 4019.062477162508,
+      "specific_energy_wh_km": 172.62129818826156,
+      "final_soc_percent": 73.70673765917171,
+      "speed_tracking_rmse_kmh": 2.751368079935527,
+      "peak_battery_power_kw": 51.43332941381593,
+      "peak_regen_power_kw": 12.31951739200489,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 0.0,
+      "saving_vs_eco_percent": -9.728697219382923
+    },
+    {
+      "controller": "Rule-Based Eco Driving",
+      "distance_km": 23.28447256505254,
+      "consumed_energy_wh": 4293.938671981322,
+      "regenerated_energy_wh": 631.2118019747359,
+      "net_energy_wh": 3662.726870006586,
+      "specific_energy_wh_km": 157.30340722872722,
+      "final_soc_percent": 74.2596295491946,
+      "speed_tracking_rmse_kmh": 3.0577674228234772,
+      "peak_battery_power_kw": 51.556112048547774,
+      "peak_regen_power_kw": 24.085944392021098,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 8.86613754279077,
+      "saving_vs_eco_percent": 0.0
+    },
+    {
+      "controller": "Energy-Aware MPC",
+      "distance_km": 11.992663366529417,
+      "consumed_energy_wh": 2014.1005251869572,
+      "regenerated_energy_wh": 450.09483162191356,
+      "net_energy_wh": 1564.0056935650437,
+      "specific_energy_wh_km": 130.4135408261405,
+      "final_soc_percent": 77.56338443842087,
+      "speed_tracking_rmse_kmh": 0.16890130662943126,
+      "peak_battery_power_kw": 39.766605434279036,
+      "peak_regen_power_kw": 20.451651568746293,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 15.657076655809709,
+      "saving_vs_eco_percent": 2.766603072446381
+    },
+    {
+      "controller": "Energy-Aware MPC",
+      "distance_km": 23.266984134784607,
+      "consumed_energy_wh": 4230.804381902346,
+      "regenerated_energy_wh": 642.7095995988407,
+      "net_energy_wh": 3588.0947823035053,
+      "specific_energy_wh_km": 154.21400390862138,
+      "final_soc_percent": 74.37808348388603,
+      "speed_tracking_rmse_kmh": 0.11155552886961104,
+      "peak_battery_power_kw": 48.82638873521844,
+      "peak_regen_power_kw": 24.786962842978454,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 10.72309020593453,
+      "saving_vs_eco_percent": 2.0376099652482837
+    }
+  ],
+  "mpc_computation": [
+    {
+      "cycle": "UDDS",
+      "steps": 1370,
+      "successful_solves": 1370,
+      "success_rate_percent": 100.0,
+      "mean_solve_time_ms": 0.7517231175193644,
+      "median_solve_time_ms": 0.7884665000119639,
+      "p95_solve_time_ms": 1.0182275499744264,
+      "maximum_solve_time_ms": 1.8951670000433296,
+      "mean_solver_iterations": 8.935036496350365
+    },
+    {
+      "cycle": "WLTC Class 3b",
+      "steps": 1801,
+      "successful_solves": 1801,
+      "success_rate_percent": 100.0,
+      "mean_solve_time_ms": 0.7594245291516671,
+      "median_solve_time_ms": 0.796849999915139,
+      "p95_solve_time_ms": 0.9990849999894635,
+      "maximum_solve_time_ms": 1.7480779999914375,
+      "mean_solver_iterations": 9.469739033870072
+    }
+  ],
+  "validation_checks": {
+    "solver_success_rate_at_least_99_percent": "passed",
+    "acceleration_constraints": "passed",
+    "predicted_nonnegative_speed": "passed",
+    "battery_soc_bounds": "passed",
+    "controller_distance_spread_below_2_percent": "passed",
+    "mpc_tracking_rmse_below_1_kmh": "passed",
+    "mpc_energy_below_normal_and_eco": "passed",
+    "p95_solve_time_below_one_second": "passed"
+  }
+}

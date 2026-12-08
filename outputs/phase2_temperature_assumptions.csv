@@ -1,0 +1,5 @@
+temperature_c,resistance_multiplier,capacity_multiplier,auxiliary_power_w
+0.0,1.6,0.85,2500.0
+15.0,1.15,0.95,1200.0
+25.0,1.0,1.0,800.0
+40.0,0.95,0.98,1800.0

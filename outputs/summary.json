@@ -1,0 +1,222 @@
+{
+  "nominal_controller_results": [
+    {
+      "controller": "Normal Driving",
+      "distance_km": 12.00057804614887,
+      "consumed_energy_wh": 2055.3115911007653,
+      "regenerated_energy_wh": 200.97025272602008,
+      "net_energy_wh": 1854.3413383747452,
+      "specific_energy_wh_km": 154.52100150874196,
+      "final_soc_percent": 77.11498162629088,
+      "speed_tracking_rmse_kmh": 3.343949323133168,
+      "peak_battery_power_kw": 43.39120268848485,
+      "peak_regen_power_kw": 9.39234559959682,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 0.0,
+      "saving_vs_eco_percent": -15.283408580420339
+    },
+    {
+      "controller": "Rule-Based Eco Driving",
+      "distance_km": 12.001816647214397,
+      "consumed_energy_wh": 2047.3900118058828,
+      "regenerated_energy_wh": 438.883322761224,
+      "net_energy_wh": 1608.5066890446587,
+      "specific_energy_wh_km": 134.02193487250037,
+      "final_soc_percent": 77.49359692510163,
+      "speed_tracking_rmse_kmh": 3.748031796492963,
+      "peak_battery_power_kw": 43.05113142012282,
+      "peak_regen_power_kw": 18.39559921534861,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 13.25724904270055,
+      "saving_vs_eco_percent": 0.0
+    },
+    {
+      "controller": "Normal Driving",
+      "distance_km": 23.282541142630617,
+      "consumed_energy_wh": 4310.625460045347,
+      "regenerated_energy_wh": 291.5629828828387,
+      "net_energy_wh": 4019.062477162508,
+      "specific_energy_wh_km": 172.62129818826156,
+      "final_soc_percent": 73.70673765917171,
+      "speed_tracking_rmse_kmh": 2.751368079935527,
+      "peak_battery_power_kw": 51.43332941381593,
+      "peak_regen_power_kw": 12.31951739200489,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 0.0,
+      "saving_vs_eco_percent": -9.728697219382923
+    },
+    {
+      "controller": "Rule-Based Eco Driving",
+      "distance_km": 23.28447256505254,
+      "consumed_energy_wh": 4293.938671981322,
+      "regenerated_energy_wh": 631.2118019747359,
+      "net_energy_wh": 3662.726870006586,
+      "specific_energy_wh_km": 157.30340722872722,
+      "final_soc_percent": 74.2596295491946,
+      "speed_tracking_rmse_kmh": 3.0577674228234772,
+      "peak_battery_power_kw": 51.556112048547774,
+      "peak_regen_power_kw": 24.085944392021098,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 8.86613754279077,
+      "saving_vs_eco_percent": 0.0
+    },
+    {
+      "controller": "Energy-Aware MPC",
+      "distance_km": 11.992663366529417,
+      "consumed_energy_wh": 2014.1005251869572,
+      "regenerated_energy_wh": 450.09483162191356,
+      "net_energy_wh": 1564.0056935650437,
+      "specific_energy_wh_km": 130.4135408261405,
+      "final_soc_percent": 77.56338443842087,
+      "speed_tracking_rmse_kmh": 0.16890130662943126,
+      "peak_battery_power_kw": 39.766605434279036,
+      "peak_regen_power_kw": 20.451651568746293,
+      "cycle": "UDDS",
+      "saving_vs_normal_percent": 15.657076655809709,
+      "saving_vs_eco_percent": 2.766603072446381
+    },
+    {
+      "controller": "Energy-Aware MPC",
+      "distance_km": 23.266984134784607,
+      "consumed_energy_wh": 4230.804381902346,
+      "regenerated_energy_wh": 642.7095995988407,
+      "net_energy_wh": 3588.0947823035053,
+      "specific_energy_wh_km": 154.21400390862138,
+      "final_soc_percent": 74.37808348388603,
+      "speed_tracking_rmse_kmh": 0.11155552886961104,
+      "peak_battery_power_kw": 48.82638873521844,
+      "peak_regen_power_kw": 24.786962842978454,
+      "cycle": "WLTC Class 3b",
+      "saving_vs_normal_percent": 10.72309020593453,
+      "saving_vs_eco_percent": 2.0376099652482837
+    }
+  ],
+  "monte_carlo_uncertainty": {
+    "seed": 20261019,
+    "cases": 30,
+    "cycle": "UDDS",
+    "mpc_specific_energy_wh_km": {
+      "mean": 129.55987728567553,
+      "standard_deviation": 8.848941449843013,
+      "p2_5": 116.83228984032166,
+      "median": 127.52334839327875,
+      "p97_5": 146.8496910471412,
+      "minimum": 111.69744236609222,
+      "maximum": 149.14013443593905
+    },
+    "mpc_tracking_rmse_kmh": {
+      "mean": 0.16900572475370684,
+      "standard_deviation": 0.0010760051915304938,
+      "p2_5": 0.16728767469601125,
+      "median": 0.16888962609829983,
+      "p97_5": 0.17057666038530828,
+      "minimum": 0.16727278406099283,
+      "maximum": 0.17070064434180127
+    },
+    "mpc_saving_vs_eco_percent": {
+      "mean": 2.807284231954119,
+      "standard_deviation": 0.1808163688822338,
+      "p2_5": 2.5333819962666384,
+      "median": 2.795503774981942,
+      "p97_5": 3.1957645449126866,
+      "minimum": 2.4593223247850036,
+      "maximum": 3.2417461215669006
+    },
+    "cases_mpc_lower_energy_than_eco": 30
+  },
+  "energy_saving_attribution": {
+    "note": "The saving versus normal driving combines a larger requested regenerative allocation (45% -> 90%) with the MPC controller. At equal allocation MPC saves about 1% of net energy; its main benefit is speed tracking.",
+    "decomposition": [
+      {
+        "cycle": "UDDS",
+        "reported_mpc_saving_vs_normal_percent": 15.657076655809709,
+        "regen_allocation_contribution_percent": 14.923078462626542,
+        "controller_contribution_percent": 0.7339981931831657,
+        "mpc_vs_normal_equal_45_percent": 1.34732334905739,
+        "mpc_vs_eco_equal_85_percent": 0.9123778053776936,
+        "mpc_vs_eco_equal_90_percent": 0.8593216318660077
+      },
+      {
+        "cycle": "WLTC Class 3b",
+        "reported_mpc_saving_vs_normal_percent": 10.72309020593453,
+        "regen_allocation_contribution_percent": 9.950679470817375,
+        "controller_contribution_percent": 0.7724107351171557,
+        "mpc_vs_normal_equal_45_percent": 1.3217004697694525,
+        "mpc_vs_eco_equal_85_percent": 0.8782402203197491,
+        "mpc_vs_eco_equal_90_percent": 0.8331216710454786
+      }
+    ],
+    "equal_regen_monte_carlo": {
+      "regen_allocation_both_controllers": 0.85,
+      "cases": 30,
+      "cases_mpc_lower_energy_than_eco": 30,
+      "saving_vs_eco_percent": {
+        "mean": 0.9172662159100967,
+        "standard_deviation": 0.049070506969612356,
+        "p2_5": 0.8155606419518683,
+        "median": 0.9285315695623229,
+        "p97_5": 0.9920046451503849,
+        "minimum": 0.8099837676128058,
+        "maximum": 1.0110975117343564
+      }
+    }
+  },
+  "degraded_battery_stress_results": [
+    {
+      "controller": "Normal Driving",
+      "distance_km": 23.282541142630617,
+      "consumed_energy_wh": 4730.174556076152,
+      "regenerated_energy_wh": 210.83430113586908,
+      "net_energy_wh": 4519.340254940283,
+      "specific_energy_wh_km": 194.10854799974197,
+      "final_soc_percent": 71.09063519728599,
+      "speed_tracking_rmse_kmh": 2.751368079935527,
+      "peak_battery_power_kw": 52.43332941381574,
+      "peak_regen_power_kw": 11.319517392004657,
+      "scenario": "Degraded battery / limited regen",
+      "saving_vs_normal_percent": 0.0,
+      "saving_vs_eco_percent": -8.559577451963051
+    },
+    {
+      "controller": "Rule-Based Eco Driving",
+      "distance_km": 23.28447256505254,
+      "consumed_energy_wh": 4695.184265351076,
+      "regenerated_energy_wh": 532.1796175667167,
+      "net_energy_wh": 4163.004647784359,
+      "specific_energy_wh_km": 178.78887469551603,
+      "final_soc_percent": 71.78588013957065,
+      "speed_tracking_rmse_kmh": 3.0577674228234772,
+      "peak_battery_power_kw": 52.55611204854759,
+      "peak_regen_power_kw": 23.085944392021123,
+      "scenario": "Degraded battery / limited regen",
+      "saving_vs_normal_percent": 7.884681990173195,
+      "saving_vs_eco_percent": 0.0
+    },
+    {
+      "controller": "Energy-Aware MPC",
+      "distance_km": 23.266984134784607,
+      "consumed_energy_wh": 4633.355380190076,
+      "regenerated_energy_wh": 544.9828201087947,
+      "net_energy_wh": 4088.3725600812813,
+      "specific_energy_wh_km": 175.71562074386264,
+      "final_soc_percent": 71.93651637153478,
+      "speed_tracking_rmse_kmh": 0.11155552886961104,
+      "peak_battery_power_kw": 49.82638873521846,
+      "peak_regen_power_kw": 23.786962842978337,
+      "scenario": "Degraded battery / limited regen",
+      "saving_vs_normal_percent": 9.536075412509431,
+      "saving_vs_eco_percent": 1.7927457213577307
+    }
+  ],
+  "validation_checks": {
+    "phase1_regression": "passed",
+    "official_cycle_data_integrity": "passed",
+    "nominal_controller_constraints": "passed",
+    "mpc_solver_success": "passed",
+    "monte_carlo_completeness": "passed",
+    "mpc_advantage_in_at_least_90_percent_of_uncertain_cases": "passed",
+    "degraded_battery_numeric_stability": "passed",
+    "attribution_decomposition_consistent": "passed",
+    "soc_and_speed_physical_bounds": "passed"
+  }
+}

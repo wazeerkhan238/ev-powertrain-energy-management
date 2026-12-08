@@ -1,0 +1,3 @@
+cycle,samples,duration_s,reference_distance_km,maximum_speed_kmh,mean_speed_kmh_including_stops
+UDDS,1370,1369.0,11.990238647222222,91.249805,31.507196445255474
+WLTC Class 3b,1801,1800.0,23.26627777777778,131.3,46.50671848972793
