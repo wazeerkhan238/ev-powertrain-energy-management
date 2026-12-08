@@ -67,3 +67,7 @@ Or open `ev_powertrain.ipynb` in Google Colab. For the MATLAB check: run `matlab
 - Parameters are representative values for a mid-size EV, not a specific manufacturer's car
 - Temperature effects are simple assumed scenarios
 - The MPC uses a simplified energy term inside the optimiser; energy is always evaluated with the full nonlinear model
+
+## Copyright
+
+© Wazeer Ahmed Khan. All rights reserved. See [LICENSE](LICENSE).
